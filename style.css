@@ -1,0 +1,585 @@
+
+
+/* Button css */
+/* 
+@property --pos-x {
+	syntax: '<percentage>';
+	initial-value: 11.14%;
+	inherits: false;
+}
+
+@property --pos-y {
+	syntax: '<percentage>';
+	initial-value: 140%;
+	inherits: false;
+}
+
+@property --spread-x {
+	syntax: '<percentage>';
+	initial-value: 150%;
+	inherits: false;
+}
+
+@property --spread-y {
+	syntax: '<percentage>';
+	initial-value: 180.06%;
+	inherits: false;
+}
+
+@property --color-1 {
+	syntax: '<color>';
+	initial-value: #000;
+	inherits: false;
+}
+
+@property --color-2 {
+	syntax: '<color>';
+	initial-value: #08012c;
+	inherits: false;
+}
+
+@property --color-3 {
+	syntax: '<color>';
+	initial-value: #4e1e40;
+	inherits: false;
+}
+
+@property --color-4 {
+	syntax: '<color>';
+	initial-value: #70464e;
+	inherits: false;
+}
+
+@property --color-5 {
+	syntax: '<color>';
+	initial-value: #88394c;
+	inherits: false;
+}
+
+@property --border-angle {
+	syntax: '<angle>';
+	initial-value: 20deg;
+	inherits: true;
+}
+
+@property --border-color-1 {
+	syntax: '<color>';
+	initial-value: hsla(340, 75%, 60%, 0.2);
+	inherits: true;
+}
+
+@property --border-color-2 {
+	syntax: '<color>';
+	initial-value: hsla(340, 75%, 40%, 0.75);
+	inherits: true;
+}
+
+@property --stop-1 {
+	syntax: '<percentage>';
+	initial-value: 37.35%;
+	inherits: false;
+}
+
+@property --stop-2 {
+	syntax: '<percentage>';
+	initial-value: 61.36%;
+	inherits: false;
+}
+
+@property --stop-3 {
+	syntax: '<percentage>';
+	initial-value: 78.42%;
+	inherits: false;
+}
+
+@property --stop-4 {
+	syntax: '<percentage>';
+	initial-value: 89.52%;
+	inherits: false;
+}
+
+@property --stop-5 {
+	syntax: '<percentage>';
+	initial-value: 100%;
+	inherits: false;
+}
+
+button {
+	border-radius: 11px;
+	padding: 16px 36px;
+	min-width: 132px;
+	font-size: 16px;
+	line-height: 19px;
+	font: inherit;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+	letter-spacing: inherit;
+	font-weight: 500;
+	color: rgba(255 255 255 / 95%);
+	border: none;
+	position: relative;
+	cursor: pointer;
+	appearance: none;
+	background: radial-gradient(
+		var(--spread-x) var(--spread-y) at var(--pos-x) var(--pos-y),
+		var(--color-1) var(--stop-1),
+		var(--color-2) var(--stop-2),
+		var(--color-3) var(--stop-3),
+		var(--color-4) var(--stop-4),
+		var(--color-5) var(--stop-5)
+	);
+	text-shadow: 0 0 2px rgba(0, 0, 0, 0.95);
+	outline: none;
+	-webkit-tap-highlight-color: transparent;
+	transition:
+		--pos-x 0.5s,
+		--pos-y 0.5s,
+		--spread-x 0.5s,
+		--spread-y 0.5s,
+		--color-1 0.5s,
+		--color-2 0.5s,
+		--color-3 0.5s,
+		--color-4 0.5s,
+		--color-5 0.5s,
+		--border-angle 0.5s,
+		--border-color-1 0.5s,
+		--border-color-2 0.5s,
+		--stop-1 0.5s,
+		--stop-2 0.5s,
+		--stop-3 0.5s,
+		--stop-4 0.5s,
+		--stop-5 0.5s;
+}
+
+button::before {
+	content: '';
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+	padding: 1px;
+	background-image: linear-gradient(var(--border-angle), var(--border-color-1), var(--border-color-2));
+	mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+	mask-composite: exclude;
+	pointer-events: none;
+}
+
+button:hover {
+	--pos-x: 0%;
+	--pos-y: 91.51%;
+	--spread-x: 120.24%;
+	--spread-y: 103.18%;
+
+	--color-1: #c96287;
+	--color-2: #c66c64;
+	--color-3: #cc7d23;
+	--color-4: #37140a;
+	--color-5: #000;
+
+	--border-angle: 190deg;
+	--border-color-1: hsla(340, 78%, 90%, 0.1);
+	--border-color-2: hsla(340, 75%, 90%, 0.6);
+
+	--stop-1: 0%;
+	--stop-2: 8.8%;
+	--stop-3: 21.44%;
+	--stop-4: 71.34%;
+	--stop-5: 85.76%;
+}
+
+button.variant {
+	--color-1: #000022;
+	--color-2: #1f3f6d;
+	--color-3: #469396;
+	--color-4: #f1ffa5;
+	--color-5: hsla(250, 80%, 2.5%, 1);
+
+	--pos-x: 40%;
+	--pos-y: 140%;
+	--spread-x: 130%;
+	--spread-y: 170.06%;
+	--stop-1: 37.35%;
+	--stop-2: 61.36%;
+	--stop-3: 78.42%;
+	--stop-4: 93.52%;
+	--stop-5: 100%;
+
+	--border-angle: 180deg;
+	--border-color-1: hsla(320, 75%, 90%, 0.9);
+	--border-color-2: hsla(320, 50%, 90%, 0.1);
+}
+
+button.variant:hover {
+	--pos-x: 0%;
+	--pos-y: 120%;
+	--spread-x: 110.24%;
+	--spread-y: 110.2%;
+
+	--color-1: #000020;
+	--color-2: #f1ffa5;
+	--color-3: #469396;
+	--color-4: #1f3f6d;
+
+	--stop-1: 0%;
+	--stop-2: 10%;
+	--stop-3: 35.44%;
+	--stop-4: 71.34%;
+	--stop-5: 150%;
+
+	--border-angle: 190deg;
+	--border-color-1: hsla(320, 75%, 90%, 0.1);
+	--border-color-2: hsla(320, 50%, 90%, 0.35);
+}
+
+small {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 32px;
+	letter-spacing: 0.05px;
+	text-decoration: none;
+	display: block;
+	text-align: center;
+	font-size: 13px;
+	font-weight: 500;
+	color: rgba(255, 255, 255, 0.2);
+}
+
+small a {
+	font-weight: 500;
+	color: rgba(255, 255, 255, 0.4);
+}
+
+
+
+ */
+
+
+
+
+
+
+      /* header style css */
+	
+*{
+    font-family: "Montserrat", serif;
+    font-weight: 700;
+    margin: 0px;
+    text-decoration: none;
+}
+            /* Курсор */
+
+
+
+
+.follow-cursor {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    pointer-events: none; /* Отключаем события клика */
+    transition: transform 0.1s ease;
+}
+
+.follow-cursor img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.follow-cursor:hover {
+    transform: scale(1.1) rotate(45deg);
+    opacity: 0.8;
+}
+
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100%;
+
+    margin-top: 0px;
+
+
+}
+
+
+header{
+    width: 100%;
+    height: 150px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    /* position: fixed; /* Фиксированное положение */
+    /* top: 0; Прикрепление к верхней части окна */
+    /* z-index: 1000; Высокий приоритет отображения */ 
+
+    margin-top: 0px;
+    margin-left: 0px;
+
+    
+}
+
+
+.header-cont1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 40%;
+    margin-left: 50px;
+}
+
+.header-cont2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    width: 38%;
+    margin-right: 50px;
+}
+
+#icon{
+    width: 80px;
+    border:3px solid #1f3f6d;
+    border-radius: 80px;
+}
+
+#icon-text{
+    color: rgba(251, 255, 0,0.8);
+    transition-duration: 0.5s;
+	cursor: pointer;
+}
+
+#icon-text:hover{
+    color: rgba(251, 255, 0);
+}
+
+.icon-block{
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    flex-direction: column; 
+    margin-top: 20px;
+
+    width: 20%; 
+    height: 150px;
+
+}
+
+
+
+
+
+/*  Модальное окно Регистрации */
+        #registrationModal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.7);
+            z-index: 10000;
+            
+        }
+        .modal-window-registration {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(48, 38, 194);
+            padding: 20px;
+            width: 500px;
+            height: 400px;
+            border-radius: 8px;
+            box-shadow: 0 0 50px rgba(251, 255, 0, 0.5);
+            
+
+        }
+        .close-btn {
+            position: absolute;
+            top: 30px;
+            right: 10px;
+            cursor: pointer;
+
+
+        }
+
+        #registrationFormUnique{
+            width: 100%;
+            height: 300px;            
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .buttons-registration{
+            width: 100%;
+            
+            margin-top: 30px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .login-btn{
+
+            margin-top: 40px;
+            width: 500px;
+            height: 150px;
+
+            display: flex;
+
+            justify-content: space-between;
+            flex-direction: column;
+
+            gap: 15px;
+        }
+
+        input{
+            width: 100%;
+            height: 200px;
+            background-color: rgba(48, 38, 194);
+
+            color: rgba(251, 255, 0);
+            border: 0px;
+            border-radius: 20px;
+            box-shadow: 0 0 30px black;
+
+            font-size: 20px;
+
+            text-align: center;
+            
+
+        }
+        
+        ::placeholder{
+            color: rgba(251, 255, 0,0.7);            
+        }
+
+
+
+
+
+        
+ /* Кнопки 2 */
+
+  .shadow__btn {
+  padding: 10px 20px;
+  border: 2px solid rgba(251, 255, 0);
+
+  font-size: 17px;
+  color: rgba(251, 255, 0,0.5);
+  border-radius: 7px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition-duration: 0.5s;
+  transition-property: box-shadow;
+
+  gap: 30px;
+}
+
+.shadow__btn {
+  background: rgba(48, 38, 194);
+  box-shadow: 0 0 25px rgba(48, 38, 194);
+}
+
+.shadow__btn:hover {
+  box-shadow: 0 0 5px rgba(73, 226, 43),
+              0 0 25px rgba(251, 255, 0),
+              0 0 50px rgba(48, 38, 194),
+              0 0 100px rgba(48, 38, 194);
+
+    color: rgba(251, 255, 0);
+    border: 2px solid rgba(251, 255, 0);
+}
+
+ #shadow__btn {
+  padding: 10px 20px;
+  border: 2px solid rgba(251, 255, 0,0.6);
+
+  font-size: 17px;
+  color: rgba(251, 255, 0,0.5);
+  border-radius: 7px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition-duration: 0.5s;
+  transition-property: box-shadow;
+
+  gap: 30px;
+}
+
+#shadow__btn {
+  background: rgba(48, 38, 194);
+  box-shadow: 0 0 25px rgba(48, 38, 194);
+}
+
+#shadow__btn:hover {
+  box-shadow: 0 0 5px rgba(73, 226, 43),
+              0 0 25px rgba(251, 255, 0),
+              0 0 50px rgba(48, 38, 194),
+              0 0 100px rgba(48, 38, 194);
+
+    color: rgba(251, 255, 0);
+    border: 2px solid rgba(251, 255, 0);
+}               
+
+
+
+
+        .container { 
+			box-shadow: 0 0 50px black;
+			padding: 30px; border-radius: 10px; 
+			box-shadow: 0 4px 15px rgba(0,0,0,0.2); 
+			width: 50%; 
+			max-width: 700px; 
+			text-align: center; 
+
+
+
+		}
+
+		.balance-section { 
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			flex-direction: column;
+
+			margin-bottom: 25px; 
+			
+			height: 80px;
+		}
+
+		.recharge-button {
+			 padding: 10px 20px; 
+			 background-color: rgba(48, 38, 194); 
+			 color: white;
+			  border: none; 
+			  border-radius: 5px; 
+			  cursor: pointer; 
+			  font-size: 1em; 
+			  transition: background-color 0.3s ease;
+			}
+
+	
+
+
+
+
+
+
+
+
+

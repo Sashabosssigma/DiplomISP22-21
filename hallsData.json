@@ -1,0 +1,34 @@
+   [
+        {
+            "id": "dinamo",
+            "name": "Динамо",
+            "pricePerHour": 2000,
+            "requiredPlayers": 12,
+            "imageName": "dinamo",
+            "color": "#007bff"
+        },
+        {
+            "id": "trud",
+            "name": "Трудовые резервы",
+            "pricePerHour": 1700,
+            "requiredPlayers": 12,
+            "imageName": "trud",
+            "color": "#17a2b8"
+        },
+        {
+            "id": "avtot",
+            "name": "Автотор",
+            "pricePerHour": 3000,
+            "requiredPlayers": 12,
+            "imageName": "avtot",
+            "color": "#6f42c1"
+        },
+        {
+            "id": "yabloko",
+            "name": "Яблочная",
+            "pricePerHour": 1500,
+            "requiredPlayers": 12,
+            "imageName": "yabloko",
+            "color": "#28a745"
+        }
+    ]
